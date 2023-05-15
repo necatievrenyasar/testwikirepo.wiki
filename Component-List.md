@@ -25,7 +25,7 @@ NeoButton(Constants.nextBtn.toLocal) {
 ###  Access Button Component
 Description about button
 
-`
+```swift
 NeoButton(Constants.nextBtn.toLocal) {
             if viewModel.checkForm() {
                 viewModel.saveBill()
@@ -34,6 +34,6 @@ NeoButton(Constants.nextBtn.toLocal) {
         .sizeType(.large)
         .addLeftImage(name: "link-arrow", color: theme.color.primary1)
 
-`
+```
 <img width="306" alt="Screenshot 2023-05-15 at 9 37 40 AM" src="https://github.com/necatievrenyasar/testwikirepo/assets/1447937/2a9202bf-8ac2-44e0-8c95-db93127680f3">
 
