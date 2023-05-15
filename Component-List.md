@@ -1,6 +1,7 @@
-Welcome to the testwikirepo wiki!
+# Nays UI Components
 
-# Left Button Component
+
+###  Left Button Component
 Description about button
 
 ```swift
@@ -19,7 +20,9 @@ NeoButton(Constants.nextBtn.toLocal) {
 
 
 
-# Access Button Component
+***
+
+###  Access Button Component
 Description about button
 
 `
